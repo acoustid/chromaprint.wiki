@@ -1,1 +1,4 @@
-Welcome to the chromaprint wiki!
+## Building
+
+- [[Building on Windows]]
+- [[Building on OS X]]
