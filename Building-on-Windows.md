@@ -1,4 +1,6 @@
-This page explains how to cross-compile Chromaprint on Linux with MinGW32. On Ubuntu, you can install the whole MinGW32 cross-compilation environment using the `mingw32` package:
+## Cross-compiling with MinGW32
+
+This section explains how to cross-compile Chromaprint on Linux with MinGW32. On Ubuntu, you can install the whole MinGW32 cross-compilation environment using the `mingw32` package:
 
 ```console
 $ sudo apt-get install mingw32
