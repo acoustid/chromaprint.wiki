@@ -6,6 +6,7 @@ Various links on content-based music analysis.
  * [Mirage: Music Similarity Plugin for Banshee](http://hop.at/mirage/) - [PDF Explanation](http://hop.at/mirage/mirage.pdf)
  * [MIREX's Audio Music Similarity and Retrieval](http://www.music-ir.org/mirex/wiki/Audio_Music_Similarity_and_Retrieval)
  * [E4896: MUSIC SIGNAL PROCESSING](http://www.ee.columbia.edu/~dpwe/e4896)
+ * [MPATE-GE 2623 Music Information Retrieval](http://www.nyu.edu/classes/bello/MIR.html)
 
 ### Beat Tracking / Tempo Estimation
 
