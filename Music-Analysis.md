@@ -7,6 +7,7 @@ Various links on content-based music analysis.
  * [MIREX's Audio Music Similarity and Retrieval](http://www.music-ir.org/mirex/wiki/Audio_Music_Similarity_and_Retrieval)
  * [E4896: MUSIC SIGNAL PROCESSING](http://www.ee.columbia.edu/~dpwe/e4896)
  * [MPATE-GE 2623 Music Information Retrieval](http://www.nyu.edu/classes/bello/MIR.html)
+ * [Creating Music by Listening (Tristan Jehan's PhD thesis)](http://web.media.mit.edu/~tristan/)
 
 ### Beat Tracking / Tempo Estimation
 
